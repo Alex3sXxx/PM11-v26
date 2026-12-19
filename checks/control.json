@@ -1,0 +1,67 @@
+{
+  "variant": "pm11_vNN",
+  "subject": "Магазин дорожных сумок",
+  "objects": {
+    "product": {
+      "source_rows": 5,
+      "expected_rows": 5,
+      "actual_rows": 5
+    },
+    "size": {
+      "source_rows": 2,
+      "expected_rows": 2,
+      "actual_rows": 2
+    },
+    "stock_item": {
+      "source_rows": 10,
+      "expected_rows": 10,
+      "actual_rows": 10
+    },
+    "customer": {
+      "source_rows": 2,
+      "expected_rows": 2,
+      "actual_rows": 2
+    },
+    "sales_order": {
+      "source_rows": 1,
+      "expected_rows": 1,
+      "actual_rows": 1
+    },
+    "order_line": {
+      "source_rows": 1,
+      "expected_rows": 1,
+      "actual_rows": 1
+    }
+  },
+  "sums": {
+    "available": {
+      "expected": 19,
+      "actual": 19
+    },
+    "historical_total": {
+      "expected": 126.00,
+      "actual": 126.00
+    }
+  },
+  "rejected_coordinates_before": 2,
+  "rejected_decisions": [
+    {
+      "file": "orders.csv",
+      "row": 2,
+      "issue_code": "INVALID_QUANTITY",
+      "reason": "quantity=0 (демонстрационный отказ на проверочной копии)",
+      "disposition": "FIXED",
+      "old_value": "0",
+      "new_value": "1"
+    },
+    {
+      "file": "orders.csv",
+      "row": 2,
+      "issue_code": "UNKNOWN_STOCK_ITEM",
+      "reason": "неверная связь размерной позиции (демонстрационный отказ)",
+      "disposition": "FIXED",
+      "old_value": "XL",
+      "new_value": "S"
+    }
+  ]
+}
